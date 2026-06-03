@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { Target, TrendingUp, Globe } from 'lucide-react'
+import { assetPath } from '@/lib/assets'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -31,17 +32,17 @@ const values = [
 ]
 
 const teamMembers = [
-  { name: 'Augustin EHUI', role: 'Associé gérant', image: './portrait-1.jpg' },
-  { name: 'Boua Daniel Fabrice NIANZOU', role: 'Associé et formateur', image: './portrait-2.jpg' },
-  { name: 'Georges KANGA', role: 'Logisticien', image: '/portrait-4.jpg' },
-  { name: 'Dr Hubert BARHANYWANWA', role: 'Coordonnateur national du projet Santé', image: '/portrait-5.jpg' },
-  { name: 'Somiah KOUADIO', role: 'Juriste chargée de la formation et des RH', image: './portrait-3.jpg' },
-  { name: 'MARTIAL CHOHO', role: 'Assistant suivi-évaluation', image: '/portrait-6.jpg' },
-  { name: 'Triphène BEHI', role: 'Secrétaire comptable', image: './portrait-2.jpg' },
-  { name: 'Dr Gildas KOPOIN', role: 'Coordonnateur du bureau de Séguéla', image: '/portrait-4.jpg' },
-  { name: 'Dr Serge MY', role: 'Coordonnateur du bureau de Man', image: '/portrait-5.jpg' },
-  { name: "Dr Stéphane KOFFI", role: "Coordonnateur du bureau d'Abengourou", image: './portrait-3.jpg' },
-  { name: "Dr N'GORAN Marc Alain", role: 'Coordonnateur du bureau de Divo', image: '/portrait-6.jpg' },
+  { name: 'Augustin EHUI', role: 'Associé gérant', image: assetPath('portrait-1.jpg') },
+  { name: 'Boua Daniel Fabrice NIANZOU', role: 'Associé et formateur', image: assetPath('portrait-2.jpg') },
+  { name: 'Georges KANGA', role: 'Logisticien', image: assetPath('portrait-4.jpg') },
+  { name: 'Dr Hubert BARHANYWANWA', role: 'Coordonnateur national du projet Santé', image: assetPath('portrait-5.jpg') },
+  { name: 'Somiah KOUADIO', role: 'Juriste chargée de la formation et des RH', image: assetPath('portrait-3.jpg') },
+  { name: 'MARTIAL CHOHO', role: 'Assistant suivi-évaluation', image: assetPath('portrait-6.jpg') },
+  { name: 'Triphène BEHI', role: 'Secrétaire comptable', image: assetPath('portrait-2.jpg') },
+  { name: 'Dr Gildas KOPOIN', role: 'Coordonnateur du bureau de Séguéla', image: assetPath('portrait-4.jpg') },
+  { name: 'Dr Serge MY', role: 'Coordonnateur du bureau de Man', image: assetPath('portrait-5.jpg') },
+  { name: "Dr Stéphane KOFFI", role: "Coordonnateur du bureau d'Abengourou", image: assetPath('portrait-3.jpg') },
+  { name: "Dr N'GORAN Marc Alain", role: 'Coordonnateur du bureau de Divo', image: assetPath('portrait-6.jpg') },
 ]
 
 const references = [
@@ -68,7 +69,7 @@ export default function About() {
     <>
       <section className="relative w-full pt-[70px]">
         <div className="relative w-full h-[350px] md:h-[450px]">
-          <img src="/meeting.jpg" alt="" className="w-full h-full object-cover" />
+          <img src={assetPath('meeting.jpg')} alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, rgba(51,51,153,0.7) 0%, rgba(0,0,0,0.3) 100%)' }} />
           <div className="absolute bottom-0 left-0 right-0 content-max-width px-6 lg:px-8 pb-10">
             <div className="flex items-center gap-4 mb-4">
@@ -99,7 +100,7 @@ export default function About() {
               </p>
             </div>
             <div className="about-animate">
-              <img src="/professional-1.jpg" alt="Équipe Enaudit" className="w-full aspect-[3/4] object-cover" />
+              <img src={assetPath('professional-1.jpg')} alt="Équipe Enaudit" className="w-full aspect-[3/4] object-cover" />
             </div>
           </div>
         </div>

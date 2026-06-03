@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { CheckCircle2, Building2, GraduationCap, Truck, HeartPulse } from 'lucide-react'
+import { assetPath } from '@/lib/assets'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -82,7 +83,7 @@ export default function Realisations() {
     <>
       <section className="relative w-full pt-[70px]">
         <div className="relative w-full h-[350px] md:h-[450px]">
-          <img src="/hero-building.jpg" alt="" className="w-full h-full object-cover" />
+          <img src={assetPath('hero-building.jpg')} alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, rgba(51,51,153,0.7) 0%, rgba(0,0,0,0.3) 100%)' }} />
           <div className="absolute bottom-0 left-0 right-0 content-max-width px-6 lg:px-8 pb-10">
             <div className="flex items-center gap-4 mb-4">

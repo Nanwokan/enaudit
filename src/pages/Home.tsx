@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ArrowRight } from 'lucide-react'
+import { assetPath } from '@/lib/assets'
 import About from '@/sections/About'
 import Services from '@/sections/Services'
 import Stats from '@/sections/Stats'
@@ -29,7 +30,7 @@ export default function Home() {
     <>
       <section className="relative w-full h-[100dvh] min-h-[600px] overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/hero-building.jpg" alt="" className="w-full h-full object-cover" />
+          <img src={assetPath('hero-building.jpg')} alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, rgba(51,51,153,0.35) 0%, rgba(0,0,0,0.2) 50%, transparent 100%)' }} />
         </div>
         <div className="absolute bottom-0 left-0 z-[2] w-full md:w-[55%] lg:w-[48%]">
@@ -66,7 +67,7 @@ export default function Home() {
 
       <section id="contact" className="bg-white">
         <div className="relative w-full h-[300px] md:h-[400px]">
-          <img src="/professional-2.jpg" alt="" className="w-full h-full object-cover" />
+          <img src={assetPath('professional-2.jpg')} alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, rgba(51,51,153,0.7) 0%, rgba(0,0,0,0.3) 100%)' }} />
           <div className="absolute bottom-0 left-0 right-0 content-max-width px-6 lg:px-8 pb-8">
             <h2 className="text-white font-times text-[32px] md:text-[42px] font-normal leading-[1.2]">Contactez-nous</h2>

@@ -3,6 +3,7 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { Link } from 'react-router-dom'
 import { ArrowRight, ChevronDown, ChevronUp, CheckCircle2 } from 'lucide-react'
+import { assetPath } from '@/lib/assets'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -63,7 +64,7 @@ export default function Formation() {
     <>
       <section className="relative w-full pt-[70px]">
         <div className="relative w-full h-[350px] md:h-[450px]">
-          <img src="/professional-1.jpg" alt="" className="w-full h-full object-cover" />
+          <img src={assetPath('professional-1.jpg')} alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, rgba(51,51,153,0.7) 0%, rgba(0,0,0,0.3) 100%)' }} />
           <div className="absolute bottom-0 left-0 right-0 content-max-width px-6 lg:px-8 pb-10">
             <div className="flex items-center gap-4 mb-4">

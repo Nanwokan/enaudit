@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { assetPath } from '@/lib/assets'
 
 export default function Footer() {
   const navLinks = [
@@ -25,7 +26,7 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <Link to="/">
               <div className="flex items-center gap-3 mb-5">
-                <img src="/logo-officiel.png" alt="Logo Enaudit" className="h-[40px] w-auto bg-white rounded px-1 py-0.5" />
+                <img src={assetPath('logo-officiel.png')} alt="Logo Enaudit" className="h-[40px] w-auto bg-white rounded px-1 py-0.5" />
                 <span className="font-bold text-[18px] tracking-[0.08em] text-white" style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}>
                   ENAUDIT
                 </span>

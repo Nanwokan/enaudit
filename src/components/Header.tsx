@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useAppStore } from '@/store/useAppStore'
+import { assetPath } from '@/lib/assets'
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
@@ -34,7 +35,7 @@ export default function Header() {
     >
       <div className="content-max-width flex items-center justify-between h-[70px] px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-3" onClick={() => setMobileOpen(false)}>
-          <img src="/logo-officiel.png" alt="Logo Enaudit" className="h-[38px] w-auto" />
+          <img src={assetPath('logo-officiel.png')} alt="Logo Enaudit" className="h-[38px] w-auto" />
           <span
             className="font-bold text-[20px] tracking-[0.08em]"
             style={{

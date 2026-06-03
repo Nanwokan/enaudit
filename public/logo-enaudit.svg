@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <!-- E vertical stroke (blue bright) -->
+  <polygon points="42,18 72,18 72,60 42,60" fill="#0099FF"/>
+  <polygon points="42,60 72,60 72,100 42,100" fill="#0099FF"/>
+
+  <!-- E top horizontal (blue deep) -->
+  <polygon points="18,18 72,18 62,32 28,32" fill="#333399"/>
+
+  <!-- E middle horizontal (blue deep) -->
+  <polygon points="28,73 100,73 100,87 28,87" fill="#333399"/>
+
+  <!-- E bottom horizontal (blue deep) -->
+  <polygon points="28,128 72,128 72,114 38,114" fill="#333399"/>
+
+  <!-- N left vertical (blue deep) -->
+  <polygon points="105,18 120,18 120,128 105,128" fill="#333399"/>
+
+  <!-- N diagonal (blue deep) -->
+  <polygon points="105,18 120,18 178,100 178,128 163,128 105,46" fill="#333399"/>
+
+  <!-- N right vertical (blue deep) -->
+  <polygon points="163,46 178,46 178,128 163,128" fill="#333399"/>
+
+  <!-- Sweep arc (blue bright) -->
+  <path d="M 18,75 C 5,95 8,125 30,138 C 70,158 140,155 195,118 C 215,104 228,82 232,60 C 234,72 228,95 210,112 C 155,158 75,165 28,142 C 8,132 2,105 12,82 C 14,78 16,76 18,75 Z" fill="#0099FF"/>
+</svg>

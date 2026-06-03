@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+    --primary: 240 50% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 94%;
+    --secondary-foreground: 0 0% 0%;
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 204 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 240 50% 40%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    font-family: 'Roboto', Arial, sans-serif;
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #333;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Times New Roman', Georgia, serif;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-[60px] md:py-[90px] px-4 sm:px-6 lg:px-8;
+  }
+
+  .content-max-width {
+    @apply max-w-[1200px] mx-auto;
+  }
+
+  .section-label {
+    @apply font-roboto text-[11px] font-medium tracking-[0.15em] uppercase;
+    color: #0099FF;
+  }
+
+  .separator-line {
+    @apply w-12 h-px;
+    background-color: #0099FF;
+    opacity: 0.5;
+  }
+
+  .nav-link-elegant {
+    position: relative;
+  }
+
+  .nav-link-elegant::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: #333399;
+    transition: width 0.4s ease;
+  }
+
+  .nav-link-elegant:hover::after {
+    width: 100%;
+  }
+}
